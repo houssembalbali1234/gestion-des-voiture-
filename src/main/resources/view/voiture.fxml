@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.TextField?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.monnom.gestionvoitures.controller.VoitureController">
+    <TableView fx:id="voitureTable">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID" />
+            <TableColumn fx:id="marqueColumn" text="Marque" />
+            <TableColumn fx:id="modeleColumn" text="Modèle" />
+            <TableColumn fx:id="anneeColumn" text="Année" />
+            <TableColumn fx:id="matriculeColumn" text="Matricule" />
+            <TableColumn fx:id="statutColumn" text="Statut" />
+        </columns>
+    </TableView>
+
+    <TextField fx:id="tfMarque" promptText="Marque" />
+    <TextField fx:id="tfModele" promptText="Modèle" />
+    <TextField fx:id="tfAnnee" promptText="Année" />
+    <TextField fx:id="tfMatricule" promptText="Matricule" />
+    <TextField fx:id="tfStatut" promptText="Statut" />
+
+    <Button fx:id="btnAjouter" text="Ajouter" onAction="#ajouterVoiture" />
+    <Button fx:id="btnModifier" text="Modifier" onAction="#modifierVoiture" />
+    <Button fx:id="btnSupprimer" text="Supprimer" onAction="#supprimerVoiture" />
+</VBox>
